@@ -19,9 +19,9 @@
 
 | 项目 | 意象 | 定位 | 状态 |
 | :--- | :--- | :--- | :--- |
-| **Vesper** | 暮星 | 跨 AI 个人记忆中枢（Remote MCP · 纯文本 Git 仓库 · AES-256 保险箱） | `Active` |
-| **Aura-Hub** | 声景 | 自建 AI 音乐与语音中枢（智能音箱跨源点播与控制） | `Active` |
-| **Prism** | 棱镜 | 个人数据与复盘看板（时间流热力图、账单与知识折射） | `Planned` |
+| **Vesper** | 暮星 | 跨 AI 个人记忆中枢 | `Active` |
+| **Aura-Hub** | 声景 | 自建 AI 音乐与语音中枢 | `Active` |
+| **Prism** | 棱镜 | 个人数据与复盘看板 | `Planned` |
 | **Clair** | 澄明 | 个人数字花园与独立站点 | `Planned` |
 | **Lumen** | 微光 | 轻量化跨端连接与提醒工具 | `Planned` |
 
