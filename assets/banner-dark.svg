@@ -1,0 +1,50 @@
+<svg width="860" height="210" viewBox="0 0 860 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowDark1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(690 78) rotate(135) scale(220 155)">
+      <stop stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#0A84FF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowDark2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 152) rotate(180) scale(140 90)">
+      <stop stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arcDark" x1="530" y1="20" x2="820" y2="195" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0.12"/>
+    </linearGradient>
+    <style>
+      .pulse { animation: breathe 4.8s ease-in-out infinite; transform-origin: 696px 76px; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.78; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.16); }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="209" rx="16" fill="#0D1117" stroke="#21262D"/>
+  <rect x="1" y="1" width="858" height="208" rx="15.5" fill="url(#glowDark1)"/>
+  <rect x="1" y="1" width="858" height="208" rx="15.5" fill="url(#glowDark2)"/>
+
+  <!-- Minimal orbital light arcs -->
+  <circle cx="696" cy="76" r="118" stroke="url(#arcDark)" stroke-width="1"/>
+  <circle cx="696" cy="76" r="74" stroke="#30363D" stroke-width="1" stroke-dasharray="3 5"/>
+  <circle cx="696" cy="76" r="34" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+
+  <!-- Vesper evening star -->
+  <g class="pulse">
+    <circle cx="696" cy="76" r="12" fill="#38BDF8" fill-opacity="0.16"/>
+    <path d="M696 67 L697.8 74.2 L705 76 L697.8 77.8 L696 85 L694.2 77.8 L687 76 L694.2 74.2 Z" fill="#38BDF8"/>
+  </g>
+  <circle cx="622" cy="120" r="2.5" fill="#6E7681"/>
+  <circle cx="764" cy="48" r="2" fill="#38BDF8" fill-opacity="0.7"/>
+  <circle cx="746" cy="148" r="3" fill="#818CF8" fill-opacity="0.55"/>
+
+  <!-- Typography -->
+  <text x="52" y="88" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.8">JazzyDai</text>
+  <text x="52" y="122" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Building quiet personal tools in light &amp; time.</text>
+
+  <line x1="52" y1="146" x2="356" y2="146" stroke="#21262D" stroke-width="1"/>
+  <text x="52" y="170" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2.2">VESPER  ·  PRISM  ·  CLAIR  ·  LUMEN</text>
+</svg>
